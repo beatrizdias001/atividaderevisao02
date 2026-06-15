@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sucesso</title>
+</head>
+<body>
+    <h1>Cadastro Realizado com Sucesso!</h1>
+    
+    <p>Seus dados foram registrados com sucesso.</p>
+    
+    <h2>Dados Cadastrados:</h2>
+    <p>
+        <strong>Nome:</strong> {{ nome }}<br>
+        <strong>Email:</strong> {{ email }}<br>
+        <strong>Idade:</strong> {{ idade }} anos
+    </p>
+    
+    <a href="{% url 'cadastro' %}">Realizar Novo Cadastro</a>
+</body>
+</html>
